@@ -6,11 +6,11 @@ package com.uthh.edd.unidad2.listaCalif;
 
 /**
  *
- * @author danie
+ * @author Javier de Jesus
  */
 public class nodoDeCalificaciones {
-     private int dato;          // valor almacenado en el nodo
-    private nodoDeCalificaciones siguiente;     // referencia al siguiente nodo (null si es el último)
+     private int dato;          
+    private nodoDeCalificaciones siguiente;     
 
     // Constructores
     public nodoDeCalificaciones(int dato) {

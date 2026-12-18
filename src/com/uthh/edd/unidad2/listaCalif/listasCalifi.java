@@ -6,7 +6,7 @@ package com.uthh.edd.unidad2.listaCalif;
 import java.util.Scanner;
 /**
  *
- * @author danie
+ * @author Javier de Jesus
  */
 public class listasCalifi {
     

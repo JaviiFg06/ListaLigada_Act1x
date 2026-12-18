@@ -6,11 +6,11 @@ package com.uthh.edd.unidad2.listaCalif;
 
 /**
  *
- * @author danie
+ * @author Javier de Jesus
  */
 public class listaCalificaciones {
-    private nodoDeCalificaciones cabeza;   // primer nodo de la lista
-    private int tamanio;                   // cantidad de calificaciones almacenadas
+    private nodoDeCalificaciones cabeza;   
+    private int tamanio;                   
 
     public listaCalificaciones() {
         this.cabeza = null;
